@@ -1,8 +1,8 @@
 # Technical Writing Portfolio
 
-**Adeyinka A. Adekunle** | GIS Solutions & Technical Documentation
+**Adeyinka A. Adekunle** | Solutions & Technical Documentation
 
-Samples of technical writing, product content, and customer enablement work from my time at Esri (ArcGIS for Microsoft 365 / ArcGIS for SharePoint) and in cloud and enterprise GIS.
+Samples of technical writing, product content, and customer enablement work from my time at Esri (ArcGIS for Microsoft 365 / ArcGIS for SharePoint).
 
 ---
 
