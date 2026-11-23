@@ -34,6 +34,6 @@ Release notes published on the Esri Community for ArcGIS for SharePoint.
 
 ## About
 
-Esri Product Engineer (2022 to 2024) with an M.S. in Geospatial Information Systems. My work focuses on explaining complex GIS and cloud technology clearly to technical and non-technical audiences.
+Esri Product Engineer (2022 to 2024) with an M.S. in Geospatial Information Systems. My work focuses on explaining complex workflows and cloud technology clearly to technical and non-technical audiences.
 
 **Contact:** adekunledeyinka@gmail.com
