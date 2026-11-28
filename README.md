@@ -5,8 +5,7 @@
 Product Marketing | Product Storytelling | Customer Engagement | Technology Adoption
 
 Welcome to my portfolio of product marketing, product communications, and customer education work.
-
-My experience spans product development and customer engagement at Esri, enterprise technology adoption at AWS, and entrepreneurship through Ansight. I focus on understanding customer needs, communicating product value, developing compelling content, and helping customers discover and adopt technology.
+Product marketing professional with 4+ years of experience across Esri and AWS. Focused on product storytelling, customer engagement, content development, and helping customers understand and adopt technology. This portfolio showcases selected work across product communications, customer education, and entrepreneurship.
 
 ---
 
