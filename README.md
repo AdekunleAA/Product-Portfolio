@@ -41,7 +41,7 @@ Created instructional content to demonstrate product functionality and guide cus
 
 ## AWS | Product Adoption & Enterprise Communications
 
-**Technical Program Manager, Data Center Supply Solutions | 2024–2025**
+**Technical Product Manager , Data Center Supply Solutions | 2024–2025**
 
 Supported the introduction and adoption of an enterprise technology platform across 10 EMEA regions.
 
@@ -59,7 +59,7 @@ Building a registered technology business, applying customer discovery, business
 
 - Generated **$3,000+ in revenue within the first three months** of launching the business.
 - Used direct and LinkedIn outreach to engage prospective customers, understand business needs, and communicate service offerings.
-- Developed the business website, brand messaging, and digital content to establish its identity and communicate its value proposition.
+- Developed the business website, brand's logos, graphics, brand messaging, and digital content to establish its identity and communicate its value proposition.
 
 **Business Website:** [ansightco.com](https://ansightco.com)
 
