@@ -8,6 +8,9 @@ Welcome to my portfolio! It features selected work from my experience at Esri an
 With 4+ years of experience across product and technology, I have worked on communicating product value, creating customer-facing content, and supporting technology adoption.
 
 ---
+Recognized as part of the team behind Esri's product experience(Left and waving)
+<img width="1897" height="582" alt="image" src="https://github.com/user-attachments/assets/65548acc-840c-4f28-bb48-df5b4a3b8ead" />
+
 
 ## Esri | Product Marketing & Customer Engagement
 
