@@ -1,5 +1,5 @@
 
-# Adeyinka A. Adekunle
+# Adeyinka Adekunle
 
 **Product Marketing | Product Storytelling | Customer Engagement**
 
