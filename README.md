@@ -3,9 +3,12 @@
 
 **Product Marketing | Product Storytelling | Customer Engagement**
 
+[**VIEW MY PORTFOLIO →**](https://adekunleaa.github.io/Product-Portfolio/portfolio.html)
+
 Welcome to my portfolio! It features selected work from my experience at Esri and AWS, as well as my entrepreneurial journey building Ansight, a technology startup.
 
 With 4+ years of experience across product and technology, I have worked on communicating product value, creating customer-facing content, and supporting technology adoption.
+
 
 ---
 Recognized as part of the team behind Esri's product experience(Left and waving)
